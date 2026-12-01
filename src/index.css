@@ -1,0 +1,219 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Lucida Grande', sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Lucida Grande', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Monaco', monospace;
+}
+
+:root {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Lucida Grande', sans-serif;
+  color-scheme: light;
+}
+
+/* W3C Focus-visible global accessibility styling with Aqua Blue Glow */
+:focus-visible {
+  outline: 2px solid #007aff !important;
+  outline-offset: 1px !important;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.35) !important;
+}
+
+/* Screen reader only utility fallback */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.focus\:not-sr-only:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: inherit;
+  margin: inherit;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+/* Classic Mac OS X Desktop Background: Iconic Aqua Blue Waves */
+.mac-desktop-bg {
+  background: 
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(93, 188, 255, 0.45) 0%, transparent 60%),
+    radial-gradient(ellipse 90% 70% at 85% 100%, rgba(20, 105, 205, 0.5) 0%, transparent 70%),
+    radial-gradient(ellipse 80% 60% at 15% 90%, rgba(10, 60, 140, 0.6) 0%, transparent 70%),
+    linear-gradient(135deg, #1b5bb5 0%, #174a96 25%, #0f3675 60%, #0b2554 100%);
+  background-attachment: fixed;
+}
+
+/* Vintage Mac OS X Brushed Metal / Pinstripe texture */
+.mac-pinstripes {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.05) 1px,
+    rgba(0, 0, 0, 0.04) 1px,
+    rgba(0, 0, 0, 0.04) 2px
+  );
+}
+
+/* Mac OS X Window Chrome Depth */
+.mac-window-shadow {
+  box-shadow: 
+    0 26px 60px -12px rgba(0, 15, 45, 0.45),
+    0 12px 24px -8px rgba(0, 15, 45, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.35) inset,
+    0 0 0 1px rgba(0, 0, 0, 0.3);
+}
+
+.mac-sheet-shadow {
+  box-shadow: 
+    0 20px 45px -8px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.4) inset,
+    0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+/* Flat Action Buttons (Replaced Aqua Gel with Clean Flat Buttons) */
+.aqua-btn-blue {
+  background: #007aff;
+  box-shadow: none;
+  border: 1px solid #0062cc;
+  color: #ffffff;
+  text-shadow: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.aqua-btn-blue:hover {
+  background: #0069d9;
+  border-color: #0056b3;
+  box-shadow: none;
+}
+
+.aqua-btn-blue:active {
+  background: #0051a8;
+  border-color: #00448d;
+  box-shadow: none;
+}
+
+/* Flat Secondary / Metal Button */
+.aqua-btn-metal {
+  background: #ffffff;
+  box-shadow: none;
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  text-shadow: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.aqua-btn-metal:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+  color: #111827;
+  box-shadow: none;
+}
+
+.aqua-btn-metal:active {
+  background: #e5e7eb;
+  border-color: #6b7280;
+  box-shadow: none;
+}
+
+/* Flat Segmented Control */
+.mac-segmented-group {
+  background: #e5e7eb;
+  box-shadow: none;
+  border: 1px solid #d1d5db;
+}
+
+.mac-segmented-btn-active {
+  background: #007aff;
+  box-shadow: none;
+  border: none;
+  color: #ffffff !important;
+  text-shadow: none;
+}
+
+/* Mac OS X 3D Glass Dock */
+.mac-dock-shelf {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.65) 0%, rgba(240, 240, 245, 0.45) 30%, rgba(215, 220, 230, 0.55) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(180, 190, 205, 0.8);
+  box-shadow: 
+    0 12px 32px rgba(0, 10, 30, 0.4),
+    0 2px 6px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Flat Traffic Light Buttons */
+.traffic-btn {
+  position: relative;
+  border-radius: 9999px;
+  box-shadow: none;
+}
+
+.traffic-red {
+  background: #ff5f56;
+  border: 1px solid #e0443e;
+}
+
+.traffic-yellow {
+  background: #ffbd2e;
+  border: 1px solid #dea123;
+}
+
+.traffic-green {
+  background: #27c93f;
+  border: 1px solid #1aab29;
+}
+
+/* Custom Mac OS X Scrollbar */
+::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-left: 1px solid #d4d4d4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #74b6fa 0%, #308cf7 50%, #1674e8 100%);
+  border-radius: 6px;
+  border: 2px solid #f0f0f0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #8dc5fc 0%, #469af9 50%, #2884f0 100%);
+}
+
+/* Text balance utility */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Tabular figures for numerals & index codes */
+.tabular-numbers {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced motion preference honoring (WCAG 2.2.2 & 2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
